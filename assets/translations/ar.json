@@ -1,0 +1,149 @@
+{
+  "app_name": "معهد تطوير الأعمال",
+  "welcome": "مرحباً بك",
+  "get_started": "ابدأ الآن",
+  "login": "تسجيل الدخول",
+  "register": "إنشاء حساب",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "confirm_password": "تأكيد كلمة المرور",
+  "first_name": "الاسم الأول",
+  "last_name": "الاسم الأخير",
+  "phone": "رقم الهاتف",
+  "forgot_password": "نسيت كلمة المرور؟",
+
+  "navigation": {
+    "home": "الرئيسية",
+    "courses": "الدورات",
+    "profile": "الملف الشخصي",
+    "settings": "الإعدادات"
+  },
+
+  "home": {
+    "good_morning": "صباح الخير",
+    "good_evening": "مساء الخير",
+    "continue_watching": "متابعة المشاهدة",
+    "my_courses": "دوراتي",
+    "new_courses": "دورات جديدة",
+    "trending": "الأكثر شيوعاً",
+    "recommended": "موصى لك"
+  },
+
+  "course": {
+    "progress": "التقدم",
+    "certificate": "الشهادة",
+    "download": "تحميل",
+    "play": "تشغيل",
+    "pause": "إيقاف مؤقت",
+    "next": "التالي",
+    "previous": "السابق",
+    "complete": "إكمال",
+    "quiz": "اختبار",
+    "results": "النتائج",
+    "score": "النتيجة",
+    "lesson": "الدرس",
+    "lessons": "الدروس",
+    "duration": "المدة",
+    "instructor": "المدرب",
+    "description": "الوصف",
+    "requirements": "المتطلبات",
+    "what_you_will_learn": "ما ستتعلمه"
+  },
+
+  "attendance": {
+    "attendance": "الحضور",
+    "scan_qr": "مسح رمز QR",
+    "check_in": "تسجيل الحضور",
+    "check_out": "تسجيل الانصراف",
+    "present": "حاضر",
+    "absent": "غائب",
+    "late": "متأخر"
+  },
+
+  "ai_tools": {
+    "business_model_generator": "منشئ نموذج الأعمال الذكي",
+    "partnership_discovery": "اكتشاف الشراكات",
+    "process_optimizer": "محسن العمليات",
+    "market_intelligence": "ذكاء السوق",
+    "negotiation_simulator": "محاكي التفاوض",
+    "generate": "إنشاء",
+    "analyze": "تحليل",
+    "optimize": "تحسين",
+    "simulate": "محاكاة"
+  },
+
+  "profile": {
+    "edit_profile": "تعديل الملف الشخصي",
+    "achievements": "الإنجازات",
+    "certificates": "الشهادات",
+    "statistics": "الإحصائيات",
+    "logout": "تسجيل الخروج"
+  },
+
+  "settings": {
+    "language": "اللغة",
+    "notifications": "الإشعارات",
+    "privacy": "الخصوصية",
+    "terms": "الشروط والأحكام",
+    "contact": "اتصل بنا",
+    "about": "حول التطبيق",
+    "version": "الإصدار"
+  },
+
+  "payment": {
+    "subscription": "الاشتراك",
+    "payment": "الدفع",
+    "plan": "الخطة",
+    "monthly": "شهري",
+    "yearly": "سنوي",
+    "free_trial": "تجربة مجانية",
+    "upgrade": "ترقية",
+    "cancel": "إلغاء"
+  },
+
+  "common": {
+    "success": "نجح",
+    "error": "خطأ",
+    "warning": "تحذير",
+    "info": "معلومات",
+    "loading": "جاري التحميل...",
+    "retry": "إعادة المحاولة",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "share": "مشاركة",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "refresh": "تحديث",
+    "close": "إغلاق",
+    "ok": "موافق",
+    "yes": "نعم",
+    "no": "لا",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+
+  "errors": {
+    "network_error": "خطأ في الشبكة",
+    "server_error": "خطأ في الخادم",
+    "invalid_email": "البريد الإلكتروني غير صحيح",
+    "invalid_password": "كلمة المرور غير صحيحة",
+    "passwords_not_match": "كلمات المرور غير متطابقة",
+    "field_required": "هذا الحقل مطلوب",
+    "login_failed": "فشل تسجيل الدخول",
+    "registration_failed": "فشل إنشاء الحساب"
+  },
+
+  "business_development": {
+    "business_model_canvas": "نموذج الأعمال التجارية",
+    "market_analysis": "تحليل السوق",
+    "competitive_analysis": "تحليل المنافسين",
+    "partnership_strategy": "استراتيجية الشراكات",
+    "negotiation_skills": "مهارات التفاوض",
+    "process_mapping": "خريطة العمليات",
+    "roi_calculation": "حساب العائد على الاستثمار",
+    "market_entry": "دخول السوق"
+  }
+}

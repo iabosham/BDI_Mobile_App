@@ -1,0 +1,220 @@
+{
+  "@@locale": "ar",
+  "@@author": "فريق تطوير BDI",
+
+  "appTitle": "معهد تطوير الأعمال",
+
+  "welcome": "مرحباً بك",
+
+  "welcomeMessage": "مرحباً بك في {appName}",
+
+  "getStarted": "ابدأ الآن",
+
+  "login": "تسجيل الدخول",
+
+  "register": "إنشاء حساب",
+
+  "email": "البريد الإلكتروني",
+
+  "emailHint": "أدخل عنوان بريدك الإلكتروني",
+
+  "password": "كلمة المرور",
+
+  "passwordHint": "أدخل كلمة المرور",
+
+  "confirmPassword": "تأكيد كلمة المرور",
+
+  "firstName": "الاسم الأول",
+
+  "lastName": "الاسم الأخير",
+
+  "phoneNumber": "رقم الهاتف",
+
+  "forgotPassword": "نسيت كلمة المرور؟",
+
+  "home": "الرئيسية",
+
+  "courses": "الدورات",
+
+  "profile": "الملف الشخصي",
+
+  "settings": "الإعدادات",
+
+  "greetingMorning": "صباح الخير",
+
+  "greetingAfternoon": "بعد الظهر الطيب",
+
+  "greetingEvening": "مساء الخير",
+
+  "personalizedGreeting": "{timeOfDay} الطيب، {userName}!",
+
+  "continueWatching": "متابعة المشاهدة",
+
+  "myCourses": "دوراتي",
+
+  "newCourses": "دورات جديدة",
+
+  "trending": "الأكثر شيوعاً",
+
+  "recommendedForYou": "موصى لك",
+
+  "progress": "التقدم",
+
+  "progressPercentage": "مكتمل {percentage}%",
+
+  "certificate": "الشهادة",
+
+  "downloadCertificate": "تحميل الشهادة",
+
+  "play": "تشغيل",
+
+  "pause": "إيقاف مؤقت",
+
+  "next": "التالي",
+
+  "previous": "السابق",
+
+  "complete": "إكمال",
+
+  "quiz": "اختبار",
+
+  "results": "النتائج",
+
+  "score": "النتيجة",
+
+  "scoreDisplay": "النتيجة: {score}/{total}",
+
+  "lesson": "درس",
+
+  "lessons": "دروس",
+
+  "lessonsCount": "{count} {count, plural, =0{لا توجد دروس} =1{درس واحد} =2{درسان} few{{count} دروس} many{{count} درساً} other{{count} درس}}",
+
+  "duration": "المدة",
+
+  "durationFormat": "{hours} ساعة و {minutes} دقيقة",
+
+  "instructor": "المدرب",
+
+  "description": "الوصف",
+
+  "requirements": "المتطلبات",
+
+  "whatYouWillLearn": "ما ستتعلمه",
+
+  "attendance": "الحضور",
+
+  "scanQr": "مسح رمز QR",
+
+  "checkIn": "تسجيل الحضور",
+
+  "checkOut": "تسجيل الانصراف",
+
+  "present": "حاضر",
+
+  "absent": "غائب",
+
+  "late": "متأخر",
+
+  "aiBusinessModelGenerator": "مولد نموذج الأعمال الذكي",
+
+  "partnershipDiscovery": "اكتشاف الشراكات",
+
+  "processOptimizer": "محسن العمليات",
+
+  "marketIntelligence": "ذكاء السوق",
+
+  "negotiationSimulator": "محاكي التفاوض",
+
+  "generate": "إنشاء",
+
+  "analyze": "تحليل",
+
+  "optimize": "تحسين",
+
+  "simulate": "محاكاة",
+
+  "language": "اللغة",
+
+  "notifications": "الإشعارات",
+
+  "privacy": "الخصوصية",
+
+  "termsAndConditions": "الشروط والأحكام",
+
+  "contactUs": "اتصل بنا",
+
+  "aboutApp": "حول التطبيق",
+
+  "version": "الإصدار",
+
+  "versionNumber": "الإصدار {version}",
+
+  "loading": "جاري التحميل...",
+
+  "retry": "إعادة المحاولة",
+
+  "cancel": "إلغاء",
+
+  "save": "حفظ",
+
+  "edit": "تعديل",
+
+  "delete": "حذف",
+
+  "share": "مشاركة",
+
+  "search": "بحث",
+
+  "searchHint": "البحث عن دورات، مدربين...",
+
+  "filter": "تصفية",
+
+  "sort": "ترتيب",
+
+  "refresh": "تحديث",
+
+  "close": "إغلاق",
+
+  "ok": "موافق",
+
+  "yes": "نعم",
+
+  "no": "لا",
+
+  "required": "مطلوب",
+
+  "optional": "اختياري",
+
+  "fieldRequired": "هذا الحقل مطلوب",
+
+  "invalidEmail": "يرجى إدخال عنوان بريد إلكتروني صحيح",
+
+  "passwordTooShort": "يجب أن تحتوي كلمة المرور على {minLength} أحرف على الأقل",
+
+  "passwordsNotMatch": "كلمات المرور غير متطابقة",
+
+  "networkError": "خطأ في الاتصال بالشبكة. يرجى التحقق من اتصالك بالإنترنت.",
+
+  "serverError": "حدث خطأ في الخادم. يرجى المحاولة مرة أخرى لاحقاً.",
+
+  "loginFailed": "فشل تسجيل الدخول. يرجى التحقق من بيانات الاعتماد.",
+
+  "registrationFailed": "فشل التسجيل. يرجى المحاولة مرة أخرى.",
+
+  "businessModelCanvas": "نموذج الأعمال التجارية",
+
+  "marketAnalysis": "تحليل السوق",
+
+  "competitiveAnalysis": "التحليل التنافسي",
+
+  "partnershipStrategy": "استراتيجية الشراكات",
+
+  "negotiationSkills": "مهارات التفاوض",
+
+  "processMapping": "خريطة العمليات",
+
+  "roiCalculation": "حساب العائد على الاستثمار",
+
+  "marketEntry": "دخول السوق"
+}

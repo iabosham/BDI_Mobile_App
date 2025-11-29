@@ -1,0 +1,70 @@
+name: bdi_mobile_app
+description: "تطبيق معهد تطوير الأعمال - منصة التعلم المدمج الذكي"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Navigation - Essential only
+  cupertino_icons: ^1.0.6
+  go_router: ^12.1.3
+  animations: ^2.0.11
+
+  # State Management (Clean Architecture)
+  flutter_bloc: ^8.1.3
+  bloc: ^8.1.2
+  equatable: ^2.0.5
+
+  # Storage & Database - Essential only
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.1
+
+  # Network & API
+  dio: ^5.4.0
+  connectivity_plus: ^5.0.2
+
+  # Professional Internationalization & Localization
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+  # Utilities
+  url_launcher: ^6.2.1
+  device_info_plus: ^9.1.1
+  package_info_plus: ^4.2.0
+
+  # Clean Architecture Dependencies
+  get_it: ^7.6.4
+  injectable: ^2.3.2
+  dartz: ^0.10.1
+
+  # Development & Testing
+  logger: ^2.0.2+1
+  json_annotation: ^4.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code Generation
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+  injectable_generator: ^2.4.1
+
+  # Linting
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  # Basic assets only
+  assets:
+    - assets/images/

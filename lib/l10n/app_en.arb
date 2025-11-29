@@ -1,0 +1,604 @@
+{
+  "@@locale": "en",
+  "@@author": "BDI Development Team",
+
+  "appTitle": "Business Development Institute",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+
+  "welcome": "Welcome",
+  "@welcome": {
+    "description": "Welcome message"
+  },
+
+  "welcomeMessage": "Welcome to {appName}",
+  "@welcomeMessage": {
+    "description": "Welcome message with app name",
+    "placeholders": {
+      "appName": {
+        "type": "String",
+        "example": "BDI"
+      }
+    }
+  },
+
+  "getStarted": "Get Started",
+  "@getStarted": {
+    "description": "Button to start using the app"
+  },
+
+  "login": "Login",
+  "@login": {
+    "description": "Login button and page title"
+  },
+
+  "register": "Register",
+  "@register": {
+    "description": "Register button and page title"
+  },
+
+  "email": "Email",
+  "@email": {
+    "description": "Email input field label"
+  },
+
+  "emailHint": "Enter your email address",
+  "@emailHint": {
+    "description": "Email input field hint"
+  },
+
+  "password": "Password",
+  "@password": {
+    "description": "Password input field label"
+  },
+
+  "passwordHint": "Enter your password",
+  "@passwordHint": {
+    "description": "Password input field hint"
+  },
+
+  "confirmPassword": "Confirm Password",
+  "@confirmPassword": {
+    "description": "Confirm password field label"
+  },
+
+  "firstName": "First Name",
+  "@firstName": {
+    "description": "First name input field"
+  },
+
+  "lastName": "Last Name",
+  "@lastName": {
+    "description": "Last name input field"
+  },
+
+  "phoneNumber": "Phone Number",
+  "@phoneNumber": {
+    "description": "Phone number input field"
+  },
+
+  "forgotPassword": "Forgot Password?",
+  "@forgotPassword": {
+    "description": "Forgot password link"
+  },
+
+  "home": "Home",
+  "@home": {
+    "description": "Home navigation item"
+  },
+
+  "courses": "Courses",
+  "@courses": {
+    "description": "Courses navigation item"
+  },
+
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile navigation item"
+  },
+
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings navigation item"
+  },
+
+  "greetingMorning": "Good Morning",
+  "@greetingMorning": {
+    "description": "Morning greeting"
+  },
+
+  "greetingAfternoon": "Good Afternoon",
+  "@greetingAfternoon": {
+    "description": "Afternoon greeting"
+  },
+
+  "greetingEvening": "Good Evening",
+  "@greetingEvening": {
+    "description": "Evening greeting"
+  },
+
+  "personalizedGreeting": "Good {timeOfDay}, {userName}!",
+  "@personalizedGreeting": {
+    "description": "Personalized greeting with time and name",
+    "placeholders": {
+      "timeOfDay": {
+        "type": "String",
+        "example": "morning"
+      },
+      "userName": {
+        "type": "String",
+        "example": "Ahmed"
+      }
+    }
+  },
+
+  "continueWatching": "Continue Watching",
+  "@continueWatching": {
+    "description": "Continue watching section"
+  },
+
+  "myCourses": "My Courses",
+  "@myCourses": {
+    "description": "My courses section"
+  },
+
+  "newCourses": "New Courses",
+  "@newCourses": {
+    "description": "New courses section"
+  },
+
+  "trending": "Trending",
+  "@trending": {
+    "description": "Trending courses section"
+  },
+
+  "recommendedForYou": "Recommended for You",
+  "@recommendedForYou": {
+    "description": "Personalized recommendations"
+  },
+
+  "progress": "Progress",
+  "@progress": {
+    "description": "Course progress"
+  },
+
+  "progressPercentage": "{percentage}% Complete",
+  "@progressPercentage": {
+    "description": "Progress percentage display",
+    "placeholders": {
+      "percentage": {
+        "type": "int",
+        "example": "75"
+      }
+    }
+  },
+
+  "certificate": "Certificate",
+  "@certificate": {
+    "description": "Certificate section"
+  },
+
+  "downloadCertificate": "Download Certificate",
+  "@downloadCertificate": {
+    "description": "Download certificate button"
+  },
+
+  "play": "Play",
+  "@play": {
+    "description": "Play video button"
+  },
+
+  "pause": "Pause",
+  "@pause": {
+    "description": "Pause video button"
+  },
+
+  "next": "Next",
+  "@next": {
+    "description": "Next button"
+  },
+
+  "previous": "Previous",
+  "@previous": {
+    "description": "Previous button"
+  },
+
+  "complete": "Complete",
+  "@complete": {
+    "description": "Complete button"
+  },
+
+  "quiz": "Quiz",
+  "@quiz": {
+    "description": "Quiz section"
+  },
+
+  "results": "Results",
+  "@results": {
+    "description": "Results section"
+  },
+
+  "score": "Score",
+  "@score": {
+    "description": "Quiz score"
+  },
+
+  "scoreDisplay": "Score: {score}/{total}",
+  "@scoreDisplay": {
+    "description": "Score display format",
+    "placeholders": {
+      "score": {
+        "type": "int",
+        "example": "8"
+      },
+      "total": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+
+  "lesson": "Lesson",
+  "@lesson": {
+    "description": "Single lesson"
+  },
+
+  "lessons": "Lessons",
+  "@lessons": {
+    "description": "Multiple lessons"
+  },
+
+  "lessonsCount": "{count} {count, plural, =1{Lesson} other{Lessons}}",
+  "@lessonsCount": {
+    "description": "Lessons count with proper pluralization",
+    "placeholders": {
+      "count": {
+        "type": "num",
+        "format": "compact"
+      }
+    }
+  },
+
+  "duration": "Duration",
+  "@duration": {
+    "description": "Content duration"
+  },
+
+  "durationFormat": "{hours}h {minutes}m",
+  "@durationFormat": {
+    "description": "Duration format display",
+    "placeholders": {
+      "hours": {
+        "type": "int",
+        "example": "2"
+      },
+      "minutes": {
+        "type": "int",
+        "example": "30"
+      }
+    }
+  },
+
+  "instructor": "Instructor",
+  "@instructor": {
+    "description": "Course instructor"
+  },
+
+  "description": "Description",
+  "@description": {
+    "description": "Content description"
+  },
+
+  "requirements": "Requirements",
+  "@requirements": {
+    "description": "Course requirements"
+  },
+
+  "whatYouWillLearn": "What You Will Learn",
+  "@whatYouWillLearn": {
+    "description": "Learning outcomes section"
+  },
+
+  "attendance": "Attendance",
+  "@attendance": {
+    "description": "Attendance section"
+  },
+
+  "scanQr": "Scan QR Code",
+  "@scanQr": {
+    "description": "Scan QR code for attendance"
+  },
+
+  "checkIn": "Check In",
+  "@checkIn": {
+    "description": "Check in for attendance"
+  },
+
+  "checkOut": "Check Out",
+  "@checkOut": {
+    "description": "Check out for attendance"
+  },
+
+  "present": "Present",
+  "@present": {
+    "description": "Present status"
+  },
+
+  "absent": "Absent",
+  "@absent": {
+    "description": "Absent status"
+  },
+
+  "late": "Late",
+  "@late": {
+    "description": "Late status"
+  },
+
+  "aiBusinessModelGenerator": "AI Business Model Generator",
+  "@aiBusinessModelGenerator": {
+    "description": "AI tool for generating business models"
+  },
+
+  "partnershipDiscovery": "Partnership Discovery",
+  "@partnershipDiscovery": {
+    "description": "AI tool for finding partnerships"
+  },
+
+  "processOptimizer": "Process Optimizer",
+  "@processOptimizer": {
+    "description": "AI tool for optimizing processes"
+  },
+
+  "marketIntelligence": "Market Intelligence",
+  "@marketIntelligence": {
+    "description": "AI market intelligence tool"
+  },
+
+  "negotiationSimulator": "Negotiation Simulator",
+  "@negotiationSimulator": {
+    "description": "AI negotiation simulator"
+  },
+
+  "generate": "Generate",
+  "@generate": {
+    "description": "Generate button for AI tools"
+  },
+
+  "analyze": "Analyze",
+  "@analyze": {
+    "description": "Analyze button"
+  },
+
+  "optimize": "Optimize",
+  "@optimize": {
+    "description": "Optimize button"
+  },
+
+  "simulate": "Simulate",
+  "@simulate": {
+    "description": "Simulate button"
+  },
+
+  "language": "Language",
+  "@language": {
+    "description": "Language setting"
+  },
+
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications setting"
+  },
+
+  "privacy": "Privacy",
+  "@privacy": {
+    "description": "Privacy setting"
+  },
+
+  "termsAndConditions": "Terms & Conditions",
+  "@termsAndConditions": {
+    "description": "Terms and conditions"
+  },
+
+  "contactUs": "Contact Us",
+  "@contactUs": {
+    "description": "Contact us option"
+  },
+
+  "aboutApp": "About App",
+  "@aboutApp": {
+    "description": "About app section"
+  },
+
+  "version": "Version",
+  "@version": {
+    "description": "App version"
+  },
+
+  "versionNumber": "Version {version}",
+  "@versionNumber": {
+    "description": "App version display",
+    "placeholders": {
+      "version": {
+        "type": "String",
+        "example": "1.0.0"
+      }
+    }
+  },
+
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading indicator text"
+  },
+
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button"
+  },
+
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button"
+  },
+
+  "save": "Save",
+  "@save": {
+    "description": "Save button"
+  },
+
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button"
+  },
+
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button"
+  },
+
+  "share": "Share",
+  "@share": {
+    "description": "Share button"
+  },
+
+  "search": "Search",
+  "@search": {
+    "description": "Search functionality"
+  },
+
+  "searchHint": "Search for courses, instructors...",
+  "@searchHint": {
+    "description": "Search input hint"
+  },
+
+  "filter": "Filter",
+  "@filter": {
+    "description": "Filter button"
+  },
+
+  "sort": "Sort",
+  "@sort": {
+    "description": "Sort button"
+  },
+
+  "refresh": "Refresh",
+  "@refresh": {
+    "description": "Refresh button"
+  },
+
+  "close": "Close",
+  "@close": {
+    "description": "Close button"
+  },
+
+  "ok": "OK",
+  "@ok": {
+    "description": "OK button"
+  },
+
+  "yes": "Yes",
+  "@yes": {
+    "description": "Yes button"
+  },
+
+  "no": "No",
+  "@no": {
+    "description": "No button"
+  },
+
+  "required": "Required",
+  "@required": {
+    "description": "Required field indicator"
+  },
+
+  "optional": "Optional",
+  "@optional": {
+    "description": "Optional field indicator"
+  },
+
+  "fieldRequired": "This field is required",
+  "@fieldRequired": {
+    "description": "Required field validation message"
+  },
+
+  "invalidEmail": "Please enter a valid email address",
+  "@invalidEmail": {
+    "description": "Invalid email validation message"
+  },
+
+  "passwordTooShort": "Password must be at least {minLength} characters",
+  "@passwordTooShort": {
+    "description": "Password length validation",
+    "placeholders": {
+      "minLength": {
+        "type": "int",
+        "example": "8"
+      }
+    }
+  },
+
+  "passwordsNotMatch": "Passwords do not match",
+  "@passwordsNotMatch": {
+    "description": "Password confirmation validation"
+  },
+
+  "networkError": "Network connection error. Please check your internet connection.",
+  "@networkError": {
+    "description": "Network error message"
+  },
+
+  "serverError": "Server error occurred. Please try again later.",
+  "@serverError": {
+    "description": "Server error message"
+  },
+
+  "loginFailed": "Login failed. Please check your credentials.",
+  "@loginFailed": {
+    "description": "Login failure message"
+  },
+
+  "registrationFailed": "Registration failed. Please try again.",
+  "@registrationFailed": {
+    "description": "Registration failure message"
+  },
+
+  "businessModelCanvas": "Business Model Canvas",
+  "@businessModelCanvas": {
+    "description": "Business development concept"
+  },
+
+  "marketAnalysis": "Market Analysis",
+  "@marketAnalysis": {
+    "description": "Market analysis concept"
+  },
+
+  "competitiveAnalysis": "Competitive Analysis",
+  "@competitiveAnalysis": {
+    "description": "Competitive analysis concept"
+  },
+
+  "partnershipStrategy": "Partnership Strategy",
+  "@partnershipStrategy": {
+    "description": "Partnership strategy concept"
+  },
+
+  "negotiationSkills": "Negotiation Skills",
+  "@negotiationSkills": {
+    "description": "Negotiation skills concept"
+  },
+
+  "processMapping": "Process Mapping",
+  "@processMapping": {
+    "description": "Process mapping concept"
+  },
+
+  "roiCalculation": "ROI Calculation",
+  "@roiCalculation": {
+    "description": "Return on investment calculation"
+  },
+
+  "marketEntry": "Market Entry",
+  "@marketEntry": {
+    "description": "Market entry strategy"
+  }
+}
